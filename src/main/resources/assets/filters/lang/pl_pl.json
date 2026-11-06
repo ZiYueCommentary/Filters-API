@@ -1,8 +1,8 @@
 {
-    "button.filters.scroll_up": "Przewiń w górę",
-    "button.filters.scroll_down": "Przewiń w dół",
-    "button.filters.enable_all": "Włącz wszystkie filtry",
-    "button.filters.disable_all": "Wyłącz wszystkie filtry",
+    "button.filters.scroll_up": "Przewiń w Górę",
+    "button.filters.scroll_down": "Przewiń w Dół",
+    "button.filters.enable_all": "Włącz Wszystkie Filtry",
+    "button.filters.disable_all": "Wyłącz Wszystkie Filtry",
     "filter.filters.uncategorized": "Nieskategoryzowane",
-    "modmenu.descriptionTranslation.filters": "Biblioteka zapewniająca system filtrowania porządkujący twoje zakładki trybu kreatywnego."
+    "modmenu.descriptionTranslation.filters": "Biblioteka zapewniająca system filtrowania do porządkowania kreatywnej zakładki twojej modyfikacji."
 }
