@@ -14,7 +14,7 @@ When you need to use advanced features, you have to include Filters API as a dep
 
 ```groovy
 repositories {
-    maven { url = "https://maven.ziyuesinicization.site/releases/" }
+    maven { url = "https://maven.ziyuesinicization.com/releases/" }
 }
 
 dependencies {
@@ -28,7 +28,7 @@ dependencies {
 
 ```groovy
 repositories {
-    maven { url = "https://maven.ziyuesinicization.site/releases/" }
+    maven { url = "https://maven.ziyuesinicization.com/releases/" }
 }
 
 dependencies {
@@ -42,7 +42,7 @@ dependencies {
 
 ```groovy
 repositories {
-    maven { url = "https://maven.ziyuesinicization.site/releases/" }
+    maven { url = "https://maven.ziyuesinicization.com/releases/" }
 }
 
 dependencies {
